@@ -15,7 +15,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeDownloads",
+		"installer-name": "hypedownloads",
 		"elgg-plugin": {
 			"id": "hypedownloads"
 		}
