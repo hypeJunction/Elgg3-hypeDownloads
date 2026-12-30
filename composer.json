@@ -23,7 +23,7 @@
     "require": {
         "php": ">=8.3",
         "composer/installers": "^2.0",
-        "elgg/elgg": "~7.0.0",
+        "elgg/elgg": "^7.0",
         "ext-intl": "*"
     },
     "autoload": {
@@ -35,6 +35,5 @@
         "allow-plugins": {
             "composer/installers": true
         }
-    },
-    "version": "1.2.3"
+    }
 }
