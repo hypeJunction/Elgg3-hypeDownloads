@@ -15,7 +15,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeDownloads"
+		"installer-name": "hypedownloads"
 	},
 	"require": {
 		"composer/installers": "~1.0",
